@@ -26,7 +26,7 @@ jobs:
         run: ruff check app tests benchmarks
 
       - name: Run Pytest unit, circuit-breaker, and FastAPI E2E suite
-        run: pytest -v
+        run: python -m pytest -v
 
       - name: Run Semantic Router Throughput & Savings Benchmark
-        run: python benchmarks/router_bench.py
+        run: python -m benchmarks.router_bench
